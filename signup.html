@@ -212,8 +212,14 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script src="scripts/emailjs-config.js"></script>
-  <script>emailjs.init(window.EMAILJS_CONFIG.PUBLIC_KEY);</script>
+  <script>
+    window.EMAILJS_CONFIG = {
+      PUBLIC_KEY:  'fSJ8f4tMtK85uR374',
+      SERVICE_ID:  'service_qy1fy7r',
+      TEMPLATE_ID: 'template_9a0ed89',
+    };
+    emailjs.init(window.EMAILJS_CONFIG.PUBLIC_KEY);
+  </script>
   <script src="scripts/main.js"></script>
   <script src="scripts/signup.js"></script>
 </body>
