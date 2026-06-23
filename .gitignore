@@ -1,0 +1,15 @@
+# EmailJS credentials — never commit real keys
+scripts/emailjs-config.js
+
+# Python server artifacts
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
